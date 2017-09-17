@@ -14,8 +14,8 @@ Available on NuGet: https://www.nuget.org/packages/LeoJHarris.AdvancedEntry NuGe
 
 _In your Android_
 
-`Xamarin.Forms.Init(); `
-`LeoJHarris.Control.Android.AdvancedEntryRenderer.Init(this);`
+Xamarin.Forms.Init();
+LeoJHarris.Control.Android.AdvancedEntryRenderer.Init(this);
 You must do this AFTER you call Xamarin.Forms.Init();
 
 _In your iOS_
