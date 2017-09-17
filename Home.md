@@ -40,49 +40,6 @@ _In your iOS_
 
 Regarding setting background color, border color and radius this is done seperately per platform so for iOS use the bindable properties that specify color etc however for android put your background xml file into your drawable folder and also you will need to put a layout folder in resources if not already exists and place color xml document if your follow my example:
 
-Sample xml for android background image:
-
-`<?xml version="1.0" encoding="UTF-8"?>
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
-  <item android:state_focused="true" >
-    <shape android:shape="rectangle">
-      <gradient
-          android:startColor="@color/entry_background"
-          android:endColor="@color/entry_background"
-          android:angle="270" />
-      <stroke
-          android:width="1dp"
-          android:color="@color/entry_border" />
-      <corners
-          android:radius="3dp" />
-      <padding
-        android:left="16dp"
-        android:right="10dp"
-        android:top="10dp"
-        android:bottom="10dp" />
-    </shape>
-  </item>
-  <item>
-    <shape android:shape="rectangle">
-      <gradient
-          android:startColor="@color/entry_background"
-          android:endColor="@color/entry_background"
-          android:angle="270" />
-      <stroke
-          android:width="1dp"
-          android:color="#21a8e1" />
-      <corners
-          android:radius="3dp" />
-      <padding
-        android:left="16dp"
-        android:right="10dp"
-        android:top="10dp"
-        android:bottom="10dp" />
-    </shape>
-  </item>
-</selector>
-`
-
 **Bindable Properties**
 
 To be added.
