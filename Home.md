@@ -10,6 +10,8 @@ Advanced entry for Xamarin.forms projects that extends the current xamarin.forms
 
 • Left icons perfect for form entry with padding enabled.
 
+• Email and compare entries validation behaviors.
+
 **Screenshots**
 
 ![](https://github.com/LeoJHarris/AdvancedEntry/blob/master/ios.jpg) ![](https://github.com/LeoJHarris/AdvancedEntry/blob/master/android.png)
@@ -32,17 +34,35 @@ _In your iOS_
 `LeoJHarris.AdvancedEntry.Plugin.iOS.AdvancedEntryRenderer.Init(); `
 `LoadApplication(new App());`
 
-`new AdvancedEntry()
+ `new AdvancedEntry()
             {
                 KeyBoardAction = LoginCommand,
-                ReturnKeyType = ReturnKeyTypes.Search,
-                HorizontalOptions = LayoutOptions.FillAndExpand,
-                BackgroundColor = Color.White
-                ,CornerRadius = 5,
-                BorderWidth = 1,
-                BorderColor = Color.Blue,
-                Placeholder = "email",
+                FocusBorderColor = Color.Yellow,
+                BorderColor = Color.Red,
+                LeftPadding = 10,
+                RightPadding = 20,
+                TopBottomPadding = 20,
+                BorderWidth = 2,
+                BackgroundColor = Color.Pink,
                 LeftIcon = "email",
+                EmailValidatorBehavior = new EmailValidatorBehavior()
+                {
+                    EmailRegularExpression = 
+                }
+            };`
+            
+            `new AdvancedEntry()
+            {
+                BorderWidth = 1,
+                CornerRadius = 2,
+                PasswordCompareValidation = new PasswordCompareValidationBehavior(new List<Entry>()
+                {
+                    OtherAdvancedEntry,
+                })
+                {
+                    ValidColor = Color.Orange,
+                    InValidColor = Color.Red
+                },
             };`
 
 **Bindable Properties**
