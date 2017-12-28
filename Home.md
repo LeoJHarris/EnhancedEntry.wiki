@@ -16,7 +16,7 @@ Enhanced entry for Xamarin.forms projects that extends the current xamarin.forms
 
 **Screenshots**
 
-![](https://github.com/LeoJHarris/EnhancedEntry/blob/master/ios.jpg) ![](https://github.com/LeoJHarris/EnhancedEntry/blob/master/android.png)
+![](https://github.com/LeoJHarris/EnhancedEntry/blob/master/ios.jpg) ![]![](https://github.com/LeoJHarris/EnhancedEntry/blob/master/android.png)
 
 **Setup**
 
