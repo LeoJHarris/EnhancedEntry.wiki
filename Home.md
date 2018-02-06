@@ -14,12 +14,9 @@ Enhanced entry for Xamarin.forms projects that extends the current xamarin.forms
 
 • Email and compare entries behavour validator (basically compares a collection of entries
 
-**PULL REQUESTS WELCOME IF YOUD LIKE TO CONTRIBUTE FUNCTIONAILITY OR ADD ADDITIONAL BEHAVOURS**
+**Gif Demo**
 
-**Screenshots**
-
-![iOS Screenshot](https://github.com/LeoJHarris/EnhancedEntry/blob/master/ios.jpg)
-![Android Screenshot](https://github.com/LeoJHarris/EnhancedEntry/blob/master/thumb3.png)
+![EnhancedEntry Gif](https://github.com/LeoJHarris/EnhancedEntry/blob/master/EnhancedEntry.gif)
 
 **Setup**
 
