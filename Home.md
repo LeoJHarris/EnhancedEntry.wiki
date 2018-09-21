@@ -105,6 +105,10 @@ Sets focus to the `NextEntry` on the given `CharacterLength`. In addition requir
 
 Toggles between masked and unmasked of a entry with type password. Use `Effects = { new ShowHiddenEntryEffect() }`
 
+* MaskedBehavior
+
+Applies a mash to the Entry. Bindable properties InValidColor and ValidColor can be set to update the color for of the drawable image within the Entry. Please set `LeftIcon` to enable this. Refer to docs. 
+
 **License**
 
 Licensed under MIT, see license file
