@@ -4,18 +4,6 @@
 
 Enhanced entry for Xamarin.forms projects that extends the current xamarin.forms entry. Unofficial. 
 
-**Collaborates Welcome! Simply submit a feature request, fork the project, add your feature, PR then Ill review and merge all going well :)**
-
-* Must have set keyboard return button command or set focus to next entry when user taps the Input Method Editor i.e. Done/Next button on keyboard tapped => do something / set focus on the next specified entry. 
-
-* Customize keyboard return button. 
-
-* Rounded corners, border color border width and background colors. On and off focus border color property change 
-
-* Left icons perfect for form entry with padding enabled.
-
-* Email and compare entries behavour validator (basically compares a collection of entries
-
 **Gif Demo**
 
 ![EnhancedEntry Gif](https://github.com/LeoJHarris/EnhancedEntry/blob/master/gif.gif)
